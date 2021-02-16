@@ -1,4 +1,4 @@
-An example file can be found [here](https://github.com/code-null/organization/blob/main/schema/structure.md) in the schema folder
+An example file can be found [here](https://github.com/code-null/organization/blob/main/schema/structure.md) in the schema folder.
 
 # Name goes here
 
